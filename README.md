@@ -559,6 +559,8 @@
 - [12306](https://github.com/nageoffer/12306)<sup>[<img height="18px" height="18px" src="https://res.wx.qq.com/a/wx_fed/assets/res/NTI4MWU5.ico" />](https://mp.weixin.qq.com/s/4YGAlDgfW5L9tQEYy6JSxQ)</sup> - 仿 12306 铁路购票系统。[在线体验](http://12306.magestack.cn) [在线文档](https://nageoffer.com/12306/)
 - [instagram-mern](https://github.com/jigar-sable/instagram-mern) - 仿 `Instagram` 项目。
 - [mobilegym](https://github.com/Purewhiter/mobilegym) - 一个跑在浏览器里的手机模拟环境，整个环境状态完全可编程。[在线体验](https://mobilegym.dev/)
+- [FreeTube](https://github.com/FreeTubeApp/FreeTube)<sup>[<img height="18px" height="18px" src="https://res.wx.qq.com/a/wx_fed/assets/res/NTI4MWU5.ico" />](https://mp.weixin.qq.com/s/dvRtbeXY0o0Hx6Jq3Vq1fQ)</sup> - 一款开源桌面 `YouTube` 播放器， 基于 `Electron`，支持 `Windows`、`Mac` 和 `Linux`.
+- [Stream-Tube-Desktop](https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop) - 一个用 `Rust` 编写的 `YouTube` 客户端，适用于 `Windows` 和 `Linux`.
 
 **[⬆️ 回到顶部 ](#github-gitee-优秀的开源项目)**
 
@@ -1025,6 +1027,7 @@
 - [StaffDeck](https://github.com/OpenBMB/StaffDeck)<sup>[<img height="18px" height="18px" src="https://res.wx.qq.com/a/wx_fed/assets/res/NTI4MWU5.ico" />](https://mp.weixin.qq.com/s/vffKjJR94DDsF3Tgewfa3A)</sup> - 一个数字员工全流程构建与管理平台。[在线文档](https://staffdeck.openbmb.cn/#/docs/introduce?lang=zh)
 - [AstrBot](https://github.com/AstrBotDevs/AstrBot)<sup>[<img height="18px" height="18px" src="https://res.wx.qq.com/a/wx_fed/assets/res/NTI4MWU5.ico" />](https://mp.weixin.qq.com/s/jB3WNN7VOG9lD8UdG0oEyQ)</sup> - 一个开源的一站式 `Agent` 聊天机器人平台，可接入主流即时通讯应用，为个人、开发者和团队提供可靠、可扩展的对话式 `AI` 基础设施。[在线文档](https://docs.astrbot.app/)
 - [chat-demo](https://github.com/deepseek-ai/chat-demo) - 克隆高仿 `DeepSeek` 官网网页的聊天界面，无需应用后端，浏览器直接配置 Api Key 即可使用。[在线体验](https://deepseek-ai.github.io/chat-demo/)
+- [MonkeyAI](https://github.com/chaitin/MonkeyAI) - 一款面向团队的开源 `AI` 办公工作台。[在线体验](https://admin.demo.work.baizhi.cloud/login) [在线文档](https://work.docs.baizhi.cloud/)
 
 **[⬆️ 回到顶部 ](#github-gitee-优秀的开源项目)**
 
@@ -1045,7 +1048,7 @@
 - [skillsgate](https://github.com/skillsgate/skillsgate)<sup>[<img height="18px" height="18px" src="https://res.wx.qq.com/a/wx_fed/assets/res/NTI4MWU5.ico" />](https://mp.weixin.qq.com/s/btXkEO60RzeVSuqri10wRg)</sup> - 一款面向 `AI` 编程 `Agent` 的可视化 `Skill` 管理工具，提供桌面端和终端 `TUI` 两种使用方式。
 - [skills-manager](https://github.com/xingkongliang/skills-manager)<sup>[<img height="18px" height="18px" src="https://res.wx.qq.com/a/wx_fed/assets/res/NTI4MWU5.ico" />](https://mp.weixin.qq.com/s/CoOlw8YpDtJvHyQXny9gOg)</sup> - 一个应用，统一管理所有 `AI` 编程工具的 `Skills`.
 - [huashu-design](https://github.com/alchaincyf/huashu-design) - - 在你的 Agent 里打一句话，拿回一份能交付的设计。
-- [baoyu-skills](https://github.com/JimLiu/baoyu-skills) - 宝玉分享的 AI Agent 技能集。
+- [baoyu-skills](https://github.com/JimLiu/baoyu-skills)<sup>[<img height="18px" height="18px" src="https://res.wx.qq.com/a/wx_fed/assets/res/NTI4MWU5.ico" />](https://mp.weixin.qq.com/s/mNu824DNoyeVxIxbSm7gHw)</sup> - 宝玉分享的 AI Agent 技能集。
 
 **[⬆️ 回到顶部 ](#github-gitee-优秀的开源项目)**
 
@@ -1154,6 +1157,7 @@
 - [app2docker](https://github.com/numen06/app2docker) - 一键将应用打包成 `Docker` 镜像的可视化平台。
 - [dockhand](https://github.com/Finsys/dockhand)<sup>[<img height="18px" height="18px" src="https://res.wx.qq.com/a/wx_fed/assets/res/NTI4MWU5.ico" />](https://mp.weixin.qq.com/s/HVFWQWxTe7e9uHO0FdVW1g)</sup> - 一款现代化、高效的 `Docker` 管理应用程序。[在线文档](https://dockhand.pro/manual/)
 - [arcane](https://github.com/getarcaneapp/arcane)<sup>[<img height="18px" height="18px" src="https://res.wx.qq.com/a/wx_fed/assets/res/NTI4MWU5.ico" />](https://mp.weixin.qq.com/s/xw_H1JtzPl8k8sHZyzf3Tg)</sup> - 现代化的 `Docker` 管理平台。
+- [kiri](https://github.com/libracoder/kiri) - 一个能替代 Docker Desktop 的轻量开源项目。[在线文档](https://docs.runkiri.com/)
 
 **[⬆️ 回到顶部 ](#github-gitee-优秀的开源项目)**
 
@@ -1271,7 +1275,8 @@
 - [Bili23-Downloader](https://github.com/ScottSloan/Bili23-Downloader) - 一款跨平台（`Windows/Linux/macOS`）的 B 站视频下载工具，支持下载 B 站投稿视频、番剧、电影等类型视频。[在线文档](https://bili23.scott-sloan.cn/)
 - [reclip](https://github.com/averygan/reclip) - 一款自主托管的开源视频和音频下载工具，拥有简洁的网页用户界面。
 - [wx_channels_download](https://github.com/ltaoo/wx_channels_download) - 微信视频号下载器。[在线文档](https://ltaoo.github.io/wx_channels_download/)
-- [Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3) - 下载器的集大成者。[在线文档](https://gd.xychr.com/zh/docs/)
+- [Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3)<sup>[<img height="18px" height="18px" src="https://res.wx.qq.com/a/wx_fed/assets/res/NTI4MWU5.ico" />](https://mp.weixin.qq.com/s/3jmY3Hy4PqZ_0QrT5g2hIw)</sup> - 下载器的集大成者。[在线文档](https://gd.xychr.com/zh/docs/)
+- [misterdownloadmanager](https://github.com/anefzaoui/misterdownloadmanager) - 一个免费开源的下载工具。
 
 **[⬆️ 回到顶部 ](#github-gitee-优秀的开源项目)**
 
@@ -1562,7 +1567,6 @@
 - [KeymouseGo](https://github.com/taojy123/KeymouseGo) - 类似按键精灵的鼠标键盘录制和自动化操作，模拟点击和键入。
 - [keyviz](https://github.com/mulaRahul/keyviz) - 一个免费的开源工具，可以实时可视化键盘和鼠标操作。
 - [Umi-OCR](https://github.com/hiroi-sora/Umi-OCR)<sup>[<img height="18px" height="18px" src="https://res.wx.qq.com/a/wx_fed/assets/res/NTI4MWU5.ico" />](https://mp.weixin.qq.com/s/v9QVGYlz2JPFSO_DvCuhgA)</sup> - `OCR` 图片转文字识别软件，完全离线。截屏/批量导入图片，支持多国语言、合并段落、竖排文字。可排除水印区域，提取干净的文本。
-- [FreeTube](https://github.com/FreeTubeApp/FreeTube)<sup>[<img height="18px" height="18px" src="https://res.wx.qq.com/a/wx_fed/assets/res/NTI4MWU5.ico" />](https://mp.weixin.qq.com/s/dvRtbeXY0o0Hx6Jq3Vq1fQ)</sup> - 一款开源桌面 `YouTube` 播放器， 基于 `Electron`，支持 `Windows`、`Mac` 和 `Linux`.
 - [geometrize](https://github.com/Tw1ddle/geometrize) - 一款桌面应用程序，可将图像几何化为几何基元。
 - [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) - 一款开源的笔记工具。
 - [CopyQ](https://github.com/hluk/CopyQ) - 具有高级功能的剪贴板管理器。[在线文档](https://copyq.readthedocs.io/en/latest/)
@@ -1647,6 +1651,7 @@
 - [shiguangschedule](https://github.com/XingHeYuZhuan/shiguangschedule) - 一款开源、无广告、极简的课程表 `Android APP`，支持教务导入。
 - [Xed-Editor](https://github.com/Xed-Editor/Xed-Editor) - 一款功能全面且可扩展的 `Android` 文本编辑器，具有语法高亮、LSP 驱动的代码智能、内置终端、扩展程序以及用于高效编辑的快速项目级工具。
 - [ZenConverter](https://github.com/Jasonzhu1207/ZenConverter) - 一个 `Android` 本地文件转换器选择手机里的文件，在手机上完成转换，不把文件上传到别人的服务器。
+- [phonebox](https://github.com/ersinkoc/phonebox) - 将闲置的 `Android` 手机变成电脑的桌面控制面板。[在线体验](https://ersinkoc.github.io/phonebox/)
 
 **[⬆️ 回到顶部 ](#github-gitee-优秀的开源项目)**
 
