@@ -1855,6 +1855,7 @@
 - [awesome-python](https://github.com/vinta/awesome-python) - 精选的 `Python` 框架、项目。[在线体验](https://awesome-python.com/)
 - [awesome-roadmaps](https://github.com/liuchong/awesome-roadmaps) - 各种编程语言、框架和工具的路线图集合。
 - [public-apis](https://github.com/public-apis/public-apis) - 免费的 `API` 接口集合。
+- [free-llm-api-hub](https://github.com/pacocartones/free-llm-api-hub) - 收录提供免费额度或试用额度的**大模型 API 服务商**，每条注明额度、是否需绑卡、`OpenAI` 兼容地址与官方来源，附 `JSON` 接口和 `MCP` 服务器。[在线体验](https://freellmapihub.com/)
 - [Awesome-gptlike-shellsite](https://github.com/bleedline/Awesome-gptlike-shellsite) - `ChatGPT` 集合项目。
 - [NetCodeTop](https://github.com/bianchenglequ/NetCodeTop) - 收集 `GitHub` 上有关. `Net`、`.NetCore` 有趣、有用、热门的开源项目。
 - [free-api](https://github.com/fangzesheng/free-api) - 免费的接口服务集合。[在线体验](https://www.free-api.com/)
