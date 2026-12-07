@@ -598,6 +598,7 @@
 - [apisix](https://github.com/apache/apisix) - `Apache` 下的云原生 `API` **网关**。[在线文档](https://apisix.apache.org/)
 - [kong](https://github.com/Kong/kong) - 云原生 `API` **网关**。[在线文档](https://konghq.com/)
 - [shenyu](https://github.com/apache/shenyu) - 异步的，高性能的，跨语言的，响应式的 `API` **网关**。[在线文档](https://shenyu.apache.org/)
+- [SpecStream](https://specstream.ai/data) : Live web data engine offering cited web search, clean URL extraction, and 20.45M+ structured CSV datasets across 121 families via REST API and MCP.
 
 **[⬆️ 回到顶部 ](#github-gitee-优秀的开源项目)**
 
