@@ -1013,6 +1013,7 @@
 - [moyin-creator](https://github.com/MemeCalculate/moyin-creator) - `AI` 影视生产级工具，支持 `Seedance2.0`，剧本到成片全流程批量化。
 - [Pixelle-Video](https://github.com/AIDC-AI/Pixelle-Video)<sup>[<img height="18px" height="18px" src="https://res.wx.qq.com/a/wx_fed/assets/res/NTI4MWU5.ico" />](https://mp.weixin.qq.com/s/Cr-EtdGXt5amhz6V7ODL5Q)</sup> - `AI` 全自动短视频引擎。[在线文档](https://aidc-ai.github.io/Pixelle-Video/zh/)
 - [autoclip](https://github.com/zhouxiaoka/autoclip) - 开源 `AI` 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、`TikTok`、`Reels` 与 `YouTube Shorts`.
+- [meow](https://github.com/upchr/meow) - 猫窝 Meow，GPL-3.0 开源跨端影视客户端宿主（Android TV / 手机 / PC / NAS 同源同进度），支持弹幕、直播、片库；可导入 TVBox / FongMi / CatVod 源包与 JS/PY 扩展源，需自行导入配置。[在线文档](https://upchr.github.io/meow/)
 
 **[⬆️ 回到顶部 ](#github-gitee-优秀的开源项目)**
 
