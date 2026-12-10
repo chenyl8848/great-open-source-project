@@ -1198,6 +1198,7 @@
 - [tools-web](https://github.com/naroat/tools-web)<sup>[<img height="18px" height="18px" src="https://res.wx.qq.com/a/wx_fed/assets/res/NTI4MWU5.ico" />](https://mp.weixin.qq.com/s/dVHHZ8kXXWSPP5LPO337GQ)</sup> - 只需简单几步，即可快速搭建属于自己的在线工具箱。[在线体验](https://tools.ranblogs.com/)
 - [MikuTools](https://github.com/Ice-Hazymoon/MikuTools)<sup>[<img height="18px" height="18px" src="https://res.wx.qq.com/a/wx_fed/assets/res/NTI4MWU5.ico" />](https://mp.weixin.qq.com/s/E1hNykvtUxQPypb9-l6Irw)</sup> - 一个轻量的工具集合。[在线体验](https://tools.miku.ac/)
 - [omni-tools](https://github.com/iib0011/omni-tools)<sup>[<img height="18px" height="18px" src="https://res.wx.qq.com/a/wx_fed/assets/res/NTI4MWU5.ico" />](https://mp.weixin.qq.com/s/wWTgUdi-nn_hU13DLzyVXQ)</sup> - 一款基于 `React` 开发的在线工具集合，提供图片、音视频、`PDF`、文本、日期时间、数学计算和数据处理等日常工具，所有文件都在本地浏览器中处理。[在线体验](https://omnitools.app/)
+- [buidl-now](https://github.com/pzzaworks/buidl-now) - 一款基于 `Next.js` 开发的开发者在线工具集合，提供 `JSON`、`YAML`、`SQL`、`XML` 格式化与转换、`JWT` 解码、哈希、正则测试、`Cron` 解析、`UUID` 与二维码生成等 100 多个工具，以及以太坊相关工具，无需注册。[在线体验](https://buidlnow.com/)
 
 **[⬆️ 回到顶部 ](#github-gitee-优秀的开源项目)**
 
