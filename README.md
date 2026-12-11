@@ -943,6 +943,7 @@
 - [llmfit](https://github.com/AlexsJones/llmfit)<sup>[<img height="18px" height="18px" src="https://res.wx.qq.com/a/wx_fed/assets/res/NTI4MWU5.ico" />](https://mp.weixin.qq.com/s/NM1EiOshq0fNoPKiXbyl-Q)</sup> - 一款终端工具，根据你系统的 `RAM`、`CPU` 和 `GPU` 为 `LLM` 模型匹配合适的规格。
 - [edict](https://github.com/cft0808/edict) - 一个基于“三省六部”制度思想的 `AI` 多智能体（`Multi-Agent`）协作系统。
 - [OlliteRT](https://github.com/NightMean/OlliteRT) - 将安卓手机变成兼容 `OpenAI` 的 `API` `LLM` 服务器。
+- [OGAM](https://github.com/off-grid-ai/OGAM) - `Off Grid AI Mobile`，在 `iPhone` 和 `Android` 上离线运行的 `AI` 应用，支持本地大模型对话、视觉、`Whisper` 语音转文字和 `Stable Diffusion` 图像生成，无需账号，数据不离开设备。
 
 **[⬆️ 回到顶部 ](#github-gitee-优秀的开源项目)**
 
