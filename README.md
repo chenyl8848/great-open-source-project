@@ -408,6 +408,7 @@
 - [document](https://github.com/ranuts/document) - 基于 `OnlyOffice` 的本地网页文档编辑器，直接在浏览器中编辑文档，无需服务器端处理，保护隐私安全。[在线体验](https://ranuts.github.io/document/)
 - [cloud-mail](https://github.com/maillab/cloud-mail) - 基于 Cloudflare 的简约响应式邮箱服务，支持邮件发送、附件收发。[在线体验](https://skymail.ink/login) [在线文档](https://doc.skymail.ink/)
 - [prehistoric-animal-museum](https://github.com/s010s/prehistoric-animal-museum) - 在线史前动物博物馆。[在线体验](https://leon-made-this.work/museum/zh-CN/)
+- [uk-hmrc-mtd-vat-drc-frs-cli](https://github.com/hanzili/uk-hmrc-mtd-vat-drc-frs-cli) - 零依赖 `MIT` 开源 `Node.js` 命令行工具，支持英国 `HMRC MTD` 9 栏增值税、建筑业 `CIS` 反向征收、`PVA` 进口递延、`16.5%` 统一税率（`FRS LCT`）、部分免税试算与 `VRN Mod-97` 税号校验，纯离线本地运行。[在线体验](https://ukvat.hanzilla.co)
 
 **[⬆️ 回到顶部 ](#github-gitee-优秀的开源项目)**
 
