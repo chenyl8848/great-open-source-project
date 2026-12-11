@@ -561,6 +561,7 @@
 - [mobilegym](https://github.com/Purewhiter/mobilegym) - 一个跑在浏览器里的手机模拟环境，整个环境状态完全可编程。[在线体验](https://mobilegym.dev/)
 - [FreeTube](https://github.com/FreeTubeApp/FreeTube)<sup>[<img height="18px" height="18px" src="https://res.wx.qq.com/a/wx_fed/assets/res/NTI4MWU5.ico" />](https://mp.weixin.qq.com/s/dvRtbeXY0o0Hx6Jq3Vq1fQ)</sup> - 一款开源桌面 `YouTube` 播放器， 基于 `Electron`，支持 `Windows`、`Mac` 和 `Linux`.
 - [Stream-Tube-Desktop](https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop) - 一个用 `Rust` 编写的 `YouTube` 客户端，适用于 `Windows` 和 `Linux`.
+- [MyDouyin](https://github.com/margbug01/MyDouyin) - 基于 `Go` 与 `MyGo` 构建的轻量原生桌面软件，在一个窗口内集成抖音、红果短剧、`TikTok`、哔哩哔哩、`YouTube`、人人视频、`TVBox` 影视与番茄小说八种模式。
 
 **[⬆️ 回到顶部 ](#github-gitee-优秀的开源项目)**
 
@@ -1013,6 +1014,7 @@
 - [moyin-creator](https://github.com/MemeCalculate/moyin-creator) - `AI` 影视生产级工具，支持 `Seedance2.0`，剧本到成片全流程批量化。
 - [Pixelle-Video](https://github.com/AIDC-AI/Pixelle-Video)<sup>[<img height="18px" height="18px" src="https://res.wx.qq.com/a/wx_fed/assets/res/NTI4MWU5.ico" />](https://mp.weixin.qq.com/s/Cr-EtdGXt5amhz6V7ODL5Q)</sup> - `AI` 全自动短视频引擎。[在线文档](https://aidc-ai.github.io/Pixelle-Video/zh/)
 - [autoclip](https://github.com/zhouxiaoka/autoclip) - 开源 `AI` 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、`TikTok`、`Reels` 与 `YouTube Shorts`.
+- [waoowaoo](https://github.com/waooAI/waoowaoo) - 一款基于 `AI` 的图片与视频创作工作台，通过与右侧 `Assistant` 连续对话，在画布中上传、整理参考素材，生成并迭代作品。
 
 **[⬆️ 回到顶部 ](#github-gitee-优秀的开源项目)**
 
@@ -1028,6 +1030,7 @@
 - [AstrBot](https://github.com/AstrBotDevs/AstrBot)<sup>[<img height="18px" height="18px" src="https://res.wx.qq.com/a/wx_fed/assets/res/NTI4MWU5.ico" />](https://mp.weixin.qq.com/s/jB3WNN7VOG9lD8UdG0oEyQ)</sup> - 一个开源的一站式 `Agent` 聊天机器人平台，可接入主流即时通讯应用，为个人、开发者和团队提供可靠、可扩展的对话式 `AI` 基础设施。[在线文档](https://docs.astrbot.app/)
 - [chat-demo](https://github.com/deepseek-ai/chat-demo) - 克隆高仿 `DeepSeek` 官网网页的聊天界面，无需应用后端，浏览器直接配置 Api Key 即可使用。[在线体验](https://deepseek-ai.github.io/chat-demo/)
 - [MonkeyAI](https://github.com/chaitin/MonkeyAI) - 一款面向团队的开源 `AI` 办公工作台。[在线体验](https://admin.demo.work.baizhi.cloud/login) [在线文档](https://work.docs.baizhi.cloud/)
+- [LangBot](https://github.com/langbot-app/LangBot) - 把 `AI` 助手接进微信、`QQ`、飞书、钉钉、`Slack`、`Discord` 等聊天软件，帮你照看社群、分担团队杂事、回答客户问题。开源，可以自己部署，也可以直接在线用。[在线体验](https://cloud.langbot.app/login) [在线文档](https://langbot.app/docs/zh/insight/guide/)
 
 **[⬆️ 回到顶部 ](#github-gitee-优秀的开源项目)**
 
@@ -1278,6 +1281,7 @@
 - [wx_channels_download](https://github.com/ltaoo/wx_channels_download) - 微信视频号下载器。[在线文档](https://ltaoo.github.io/wx_channels_download/)
 - [Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3)<sup>[<img height="18px" height="18px" src="https://res.wx.qq.com/a/wx_fed/assets/res/NTI4MWU5.ico" />](https://mp.weixin.qq.com/s/3jmY3Hy4PqZ_0QrT5g2hIw)</sup> - 下载器的集大成者。[在线文档](https://gd.xychr.com/zh/docs/)
 - [misterdownloadmanager](https://github.com/anefzaoui/misterdownloadmanager) - 一个免费开源的下载工具。
+- [tdl-next](https://github.com/beautifulrem/tdl-next) - 批量下载和管理 `Telegram` 文件。
 
 **[⬆️ 回到顶部 ](#github-gitee-优秀的开源项目)**
 
@@ -1629,7 +1633,8 @@
 - [Inkeys](https://github.com/Alan-CRL/Inkeys) - 全能型屏幕批注工具。[在线文档](https://www.inkeys.top/)
 - [Screenbox](https://github.com/huynhsontung/Screenbox) - 一款基于 `LibVLC` 的 `Windows` 媒体播放器。
 - [DeskBox](https://github.com/Tianyu199509/DeskBox) - 免费开源、本地优先的 `Windows 10/11` 桌面整理工具，提供原生质感的 `WinUI3` 格子。
-- [BrimDeck](https://github.com/MoFeng2223/BrimDeck) - 一款 `Windows11` 上的灵动岛，在屏幕顶部集中显示 `AI` 编程工具的额度与用量、正在播放的音乐、系统读数和无线设备电量，并提供剪贴板记录与文件中转。
+- [BrimDeck](https://github.com/MoFeng2223/BrimDeck)<sup>[<img height="18px" height="18px" src="https://res.wx.qq.com/a/wx_fed/assets/res/NTI4MWU5.ico" />](https://mp.weixin.qq.com/s/4TSdBFEIb6fNiQjPpDJJZA)</sup> - 一款 `Windows11` 上的灵动岛，在屏幕顶部集中显示 `AI` 编程工具的额度与用量、正在播放的音乐、系统读数和无线设备电量，并提供剪贴板记录与文件中转。
+- [SnowAir](https://github.com/CM-idea/SnowAir) - 一套轻量的 `Windows` 截图与标注工具，覆盖截图、长截图、录屏、`OCR` 识别、标注与贴图。
 
 **[⬆️ 回到顶部 ](#github-gitee-优秀的开源项目)**
 
@@ -1817,6 +1822,7 @@
 - [1000-chinese-independent-developer-plus](https://github.com/XiaomingX/1000-chinese-independent-developer-plus) - 1000 个中国独立开发者项目汇总。
 - [AiToEarn](https://github.com/yikart/AiToEarn) - 通过 AI Agent 自动化，帮助 OPC（一人公司）、创作者、品牌与企业在全球主流平台上构建、分发并变现内容。[在线体验](https://aitoearn.ai/zh-CN)
 - [HowToLiveBetter](https://github.com/eternity4719/HowToLiveBetter) - 高性价比人生指南。
+- [ai-money-maker-handbook](https://github.com/XiaomingX/ai-money-maker-handbook) - `AI` 副业赚钱大集合，教你如何利用 `AI` 做一些副业项目，赚取更多额外收益。
 
 **[⬆️ 回到顶部 ](#github-gitee-优秀的开源项目)**
 
@@ -1893,6 +1899,7 @@
 - [chinese-dos-games](https://github.com/rwv/chinese-dos-games) - 中文 `DOS` 游戏合集，目前共有 1898 款游戏。[在线体验](https://dos.lol/)
 - [tvbox18](https://github.com/qirenzhidao/tvbox18) - TV 宝盒接口。
 - [collect-txt](https://github.com/kimwang1978/collect-txt) - 直播视频源。
+- [freebie-radar](https://github.com/ZiChuanLan/freebie-radar) - 一款开箱即用的多兴趣信息聚合与精准推送工作台。[在线体验](https://radar.zichuanlan.top/) [在线文档](https://zichuanlan.github.io/freebie-radar/)
 
 **[⬆️ 回到顶部 ](#github-gitee-优秀的开源项目)**
 
