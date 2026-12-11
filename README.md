@@ -1736,6 +1736,7 @@
 - [AFFiNE](https://github.com/toeverything/AFFiNE) - 一个集规划、分类和创建于一体的下一代知识库。[在线体验](https://app.affine.pro/)
 - [mindoc](https://github.com/mindoc-org/mindoc)<sup>[<img height="18px" height="18px" src="https://res.wx.qq.com/a/wx_fed/assets/res/NTI4MWU5.ico" />](https://mp.weixin.qq.com/s/XEoyuopUQQ1EC7AEIjZ0tw)</sup> - 一款针对 IT 团队开发、基于 `Go` 实现、简单好用的文档管理系统。[在线体验](https://mindoc.com.cn/) [在线文档](https://www.iminho.me/)
 - [docs](https://github.com/suitenumerique/docs) - 一个基于 `Django` 和 `React` 构建可扩展的协作笔记、`Wiki` 和文档平台。[在线体验](https://impress-preprod.beta.numerique.gouv.fr/docs/6ee5aac4-4fb9-457d-95bf-bb56c2467713/)
+- [pzza-docs](https://github.com/pzzaworks/pzza-docs) - 一个基于 `Next.js` 和 `React Server Components` 的 `MDX` **文档框架**，支持侧边栏、站内搜索、`Mermaid` 图表、`KaTeX` 公式、多语言，并可输出 `llms.txt`。[在线文档](https://docs.pzza.works/)
 
 **[⬆️ 回到顶部 ](#github-gitee-优秀的开源项目)**
 
