@@ -843,6 +843,7 @@
 ### 运维监控
 
 - [hertzbeat](https://github.com/dromara/hertzbeat)<sup>[<img height="18px" height="18px" src="https://res.wx.qq.com/a/wx_fed/assets/res/NTI4MWU5.ico" />](https://mp.weixin.qq.com/s/DBibF9sRHBtzvDMW57CPBw)</sup> - 易用友好的**实时监控告警系统**，无需 `Agent`，强大自定义监控能力。[在线体验](https://console.tancloud.cn/passport/login)
+- [SiteWatcher](https://github.com/NikKurkov/sitewatcher) - 基于 Python 和 SQLite 的自托管网站监控工具，支持可用性与响应时间历史、TLS 证书及域名到期检查、公开状态页，可通过 Docker Compose 部署。
 - [webfunny_monitor](https://github.com/a597873885/webfunny_monitor) - 轻量级的**前端监控系统**，无埋点监控前端日志，实时分析前端健康状态。
 - [KnowStreaming](https://github.com/didi/KnowStreaming) - 一套云原生的 `Kafka` 管控平台，脱胎于众多互联网内部多年的 `Kafka` 运营实践经验，专注于 `Kafka` 运维管控、监控告警、资源治理、多活容灾等核心场景。[在线文档](https://doc.knowstreaming.com/product/1-brief-introduction)
 - [Jpom](https://github.com/dromara/Jpom)<sup>[<img height="18px" height="18px" src="https://res.wx.qq.com/a/wx_fed/assets/res/NTI4MWU5.ico" />](https://mp.weixin.qq.com/s/Pr8LhKN1ESE4fAgmZGT_yA)</sup> - 简而轻的低侵入式在线构建、自动部署、日常运维、项目监控软件。[在线文档](https://jpom.top/)
