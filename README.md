@@ -943,6 +943,7 @@
 - [llmfit](https://github.com/AlexsJones/llmfit)<sup>[<img height="18px" height="18px" src="https://res.wx.qq.com/a/wx_fed/assets/res/NTI4MWU5.ico" />](https://mp.weixin.qq.com/s/NM1EiOshq0fNoPKiXbyl-Q)</sup> - 一款终端工具，根据你系统的 `RAM`、`CPU` 和 `GPU` 为 `LLM` 模型匹配合适的规格。
 - [edict](https://github.com/cft0808/edict) - 一个基于“三省六部”制度思想的 `AI` 多智能体（`Multi-Agent`）协作系统。
 - [OlliteRT](https://github.com/NightMean/OlliteRT) - 将安卓手机变成兼容 `OpenAI` 的 `API` `LLM` 服务器。
+- [Orkas](https://github.com/Orkas-AI/Orkas) - 开源桌面 AI 工作台，支持在 Windows 和 macOS 上按项目组织文件、任务和本地编码 Agent 会话，并汇总结果供审阅。[使用文档](https://orkas.ai/claude-code-opencode-cline-orchestration/?lang=zh&source=gh_chencoding)
 
 **[⬆️ 回到顶部 ](#github-gitee-优秀的开源项目)**
 
