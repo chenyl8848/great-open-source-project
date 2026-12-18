@@ -960,6 +960,7 @@
 - [codeburn](https://github.com/getagentseal/codeburn)<sup>[<img height="18px" height="18px" src="https://res.wx.qq.com/a/wx_fed/assets/res/NTI4MWU5.ico" />](https://mp.weixin.qq.com/s/w8EeA8jgIBDSMij4r-l2eA)</sup> - 一款用于追踪 `AI` 编程助手 `Token` 用量的工具。[在线文档](https://codeburn.app/docs)
 - [OmniRoute](https://github.com/diegosouzapw/OmniRoute) 一款开源 `AI` `API` 网关，提供统一接口聚合 200+ `AI` 服务商。
 - [magpie](https://github.com/yetone/magpie)<sup>[<img height="18px" height="18px" src="https://res.wx.qq.com/a/wx_fed/assets/res/NTI4MWU5.ico" />](https://mp.weixin.qq.com/s/eURdy9oR_D5LEChAa3KUnA)</sup> - 一处搞定每个 `Agent` 的模型。[在线文档](https://usemagpie.ai/docs/zh/start)
+- [ai-panel](https://github.com/ai-dashboad/ai-panel) - 开源自托管 AI API 网关 / Token 中转站系统，Go + React，MIT 协议，兼容 OpenAI 与 Anthropic，支持密钥池故障转移、限流与预付计费。[在线体验](https://demo.ai.dtok.io) [在线文档](https://docs.ai.dtok.io)
 
 **[⬆️ 回到顶部 ](#github-gitee-优秀的开源项目)**
 
