@@ -1390,6 +1390,7 @@
 - [react-video-editor](https://github.com/designcombo/react-video-editor) - 一款基于 `React` + `TypeScript` 实现的在线视频剪辑工具。[在线体验](https://designcombo.dev/edit)
 - [clip-js](https://github.com/mohyware/clip-js) - 一个由 `Next.js` 构建的在线视频剪辑器。[在线体验](https://clipjs.vercel.app/projects)
 - [OpenCut](https://github.com/OpenCut-app/OpenCut) - CapCut 开源替代品。[在线体验](https://opencut.app/projects)
+- [hyperframes](https://github.com/heygen-com/hyperframes) - HeyGen 开源（`Apache 2.0`）的 `AI` 视频编辑器，用 `HTML`、`CSS` 和 `JS` 动画写视频并渲染成 `MP4`，附带 `CLI` 和给 `Claude Code`、`Codex`、`Cursor` 等编程 `Agent` 用的 `Skill`。[在线体验](https://hyperframes.studio)
 
 **[⬆️ 回到顶部 ](#github-gitee-优秀的开源项目)**
 
