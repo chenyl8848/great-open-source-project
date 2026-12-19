@@ -69,7 +69,7 @@
     - [音频处理](#音频处理)
     - [影视工具](#影视工具)
     - [应用平台](#应用平台)
-    - [Agent](#agent)
+    - [DeepSeek Harness](#deepseek-harness)
     - [Skill](#skill)
     - [提示词工具](#提示词工具)
     - [编程助手](#编程助手)
@@ -88,7 +88,7 @@
     - [海报工具](#海报工具)
     - [阅读工具](#阅读工具)
     - [转换工具](#转换工具)
-    - [录屏工具](#录屏工具)
+    - [截屏\&录屏工具](#截屏录屏工具)
     - [科学上网](#科学上网)
     - [版本管理](#版本管理)
     - [视频剪辑](#视频剪辑)
@@ -561,6 +561,7 @@
 - [mobilegym](https://github.com/Purewhiter/mobilegym) - 一个跑在浏览器里的手机模拟环境，整个环境状态完全可编程。[在线体验](https://mobilegym.dev/)
 - [FreeTube](https://github.com/FreeTubeApp/FreeTube)<sup>[<img height="18px" height="18px" src="https://res.wx.qq.com/a/wx_fed/assets/res/NTI4MWU5.ico" />](https://mp.weixin.qq.com/s/dvRtbeXY0o0Hx6Jq3Vq1fQ)</sup> - 一款开源桌面 `YouTube` 播放器， 基于 `Electron`，支持 `Windows`、`Mac` 和 `Linux`.
 - [Stream-Tube-Desktop](https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop) - 一个用 `Rust` 编写的 `YouTube` 客户端，适用于 `Windows` 和 `Linux`.
+- [youtube-desktop](https://github.com/CN-Tower/youtube-desktop) - 基于 `Electron` 构建仿 B 站、`YouTube` 的第三方桌面客户端。
 - [MyDouyin](https://github.com/margbug01/MyDouyin) - 基于 `Go` 与 `MyGo` 构建的轻量原生桌面软件，在一个窗口内集成抖音、红果短剧、`TikTok`、哔哩哔哩、`YouTube`、人人视频、`TVBox` 影视与番茄小说八种模式。
 
 **[⬆️ 回到顶部 ](#github-gitee-优秀的开源项目)**
@@ -779,6 +780,7 @@
 - [localsend](https://github.com/localsend/localsend) - 文件共享开源工具。
 - [file-transfer-go](https://github.com/MatrixSeven/file-transfer-go) - `Go` + `React` 开发的端到端 `WebRTC` 的文件/文字传输、桌面共享工具，安全，隐私，数据不经过服务器。[在线体验](https://transfer.52python.cn/?type=webrtc&mode=send)
 - [plain-app](https://github.com/plainhub/plain-app)<sup>[<img height="18px" height="18px" src="https://res.wx.qq.com/a/wx_fed/assets/res/NTI4MWU5.ico" />](https://mp.weixin.qq.com/s/pXQ2RSGh76iQ1xhh8f0pDQ)</sup> - 一款开源安卓应用，可让您通过网页浏览器安全地管理手机，通过简洁易用的界面，访问文件、媒体、联系人、短信、通话记录等。
+- [nectarlink](https://github.com/thtbee/nectarlink) - 一款面向安卓手机和电脑的开源协同工具。[在线文档](https://nectarlink.org/docs/)
 
 **[⬆️ 回到顶部 ](#github-gitee-优秀的开源项目)**
 
@@ -1015,6 +1017,7 @@
 - [Pixelle-Video](https://github.com/AIDC-AI/Pixelle-Video)<sup>[<img height="18px" height="18px" src="https://res.wx.qq.com/a/wx_fed/assets/res/NTI4MWU5.ico" />](https://mp.weixin.qq.com/s/Cr-EtdGXt5amhz6V7ODL5Q)</sup> - `AI` 全自动短视频引擎。[在线文档](https://aidc-ai.github.io/Pixelle-Video/zh/)
 - [autoclip](https://github.com/zhouxiaoka/autoclip) - 开源 `AI` 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、`TikTok`、`Reels` 与 `YouTube Shorts`.
 - [waoowaoo](https://github.com/waooAI/waoowaoo) - 一款基于 `AI` 的图片与视频创作工作台，通过与右侧 `Assistant` 连续对话，在画布中上传、整理参考素材，生成并迭代作品。
+- [huobao-drama](https://github.com/chatfire-AI/huobao-drama) - 一个基于 `AI` 的短剧自动化生产平台，实现从剧本生成、角色设计、分镜制作到视频合成的全流程自动化。
 
 **[⬆️ 回到顶部 ](#github-gitee-优秀的开源项目)**
 
@@ -1034,12 +1037,13 @@
 
 **[⬆️ 回到顶部 ](#github-gitee-优秀的开源项目)**
 
-### Agent
+### DeepSeek Harness
 
 - [dsh-web-ui](https://github.com/zhu1090093659/dsh-web-ui) - DeepSeek Harness (DSH) Web UI 的插件和皮肤集合，提供任务板、`Git` 图表、右侧面板、远程移动 UI、宠物、实时令牌统计信息和皮肤中心邓功能。
 - [dsh-desktop](https://github.com/dataelement/dsh-desktop)<sup>[<img height="18px" height="18px" src="https://res.wx.qq.com/a/wx_fed/assets/res/NTI4MWU5.ico" />](https://mp.weixin.qq.com/s/8iuu9KiX72R3KJTCqU8ZZA)</sup> - 为 `DeepSeek Harness` 打造的本地优先、跨平台桌面应用。
 - [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go)<sup>[<img height="18px" height="18px" src="https://res.wx.qq.com/a/wx_fed/assets/res/NTI4MWU5.ico" />](https://mp.weixin.qq.com/s/D3YiYYRQrw3Gvzx-z-OjiQ)</sup> - 手机端的 DeepSeek Harness, 既能手机本机运行，也能远程遥控操作电脑。
-- [DS-Bot](https://github.com/Fei-Craft/DS-Bot) - 一款基于 `DeepSeek Harness` 构建的 AI 协作工具，可创建拥有独立记忆的助手，在群聊中分派任务、协作完成工作。
+- [DS-Bot](https://github.com/Fei-Craft/DS-Bot)<sup>[<img height="18px" height="18px" src="https://res.wx.qq.com/a/wx_fed/assets/res/NTI4MWU5.ico" />](https://mp.weixin.qq.com/s/hXjfEKc32AkNcUon0qkHyw)</sup> - 一款基于 `DeepSeek Harness` 构建的 AI 协作工具，可创建拥有独立记忆的助手，在群聊中分派任务、协作完成工作。
+- [dsh-image-gen](https://github.com/shanliuling/dsh-image-gen) - `DeepSeek Harness` 的原生图像创作插件。
 
 ### Skill
 
@@ -1160,7 +1164,7 @@
 - [app2docker](https://github.com/numen06/app2docker) - 一键将应用打包成 `Docker` 镜像的可视化平台。
 - [dockhand](https://github.com/Finsys/dockhand)<sup>[<img height="18px" height="18px" src="https://res.wx.qq.com/a/wx_fed/assets/res/NTI4MWU5.ico" />](https://mp.weixin.qq.com/s/HVFWQWxTe7e9uHO0FdVW1g)</sup> - 一款现代化、高效的 `Docker` 管理应用程序。[在线文档](https://dockhand.pro/manual/)
 - [arcane](https://github.com/getarcaneapp/arcane)<sup>[<img height="18px" height="18px" src="https://res.wx.qq.com/a/wx_fed/assets/res/NTI4MWU5.ico" />](https://mp.weixin.qq.com/s/xw_H1JtzPl8k8sHZyzf3Tg)</sup> - 现代化的 `Docker` 管理平台。
-- [kiri](https://github.com/libracoder/kiri) - 一个能替代 Docker Desktop 的轻量开源项目。[在线文档](https://docs.runkiri.com/)
+- [kiri](https://github.com/libracoder/kiri)<sup>[<img height="18px" height="18px" src="https://res.wx.qq.com/a/wx_fed/assets/res/NTI4MWU5.ico" />](https://mp.weixin.qq.com/s/Pr1Z5Zj8G_vVCE736a22Gw)</sup> - 一个能替代 Docker Desktop 的轻量开源项目。[在线文档](https://docs.runkiri.com/)
 
 **[⬆️ 回到顶部 ](#github-gitee-优秀的开源项目)**
 
@@ -1338,7 +1342,7 @@
 
 **[⬆️ 回到顶部 ](#github-gitee-优秀的开源项目)**
 
-### 录屏工具
+### 截屏&录屏工具
 
 - [Cap](https://github.com/CapSoftware/Cap) - 一款基于 `React` 实现、简单易用的分享和录制屏幕视频工具。
 - [pear-rec](https://github.com/027xiguapi/pear-rec) - 一款开源、免费和功能强大的截屏、录屏和录音软件，适用于多个平台和各种使用场景。[在线体验](https://pear-rec-xiguapi.vercel.app/)
@@ -1349,6 +1353,7 @@
 - [QuickRecorder](https://github.com/lihaoyun6/QuickRecorder) - 多功能、轻量化、高性能的 `MacOS` **屏幕录制**工具。
 - [bilirec](https://github.com/bilirec/bilirec) - 专为低配设备优化的 B 站直播录制与回放一体化工具，可在手机上运行。[在线文档](https://www.bilirec.org/zh-cn/)
 - [OhMyShot](https://github.com/MMFoundation/OhMyShot) - 一款原生 `macOS` **截图与录屏**工具，支持滚动截图、标注、贴图和端侧离线 `OCR`（公式转 `LaTeX`、表格识别），兼容 `CleanShot X` 的 `URL` 命令。[在线体验](https://www.ohmyshot.org/zh/)
+- [SnowAir](https://github.com/CM-idea/SnowAir) - 一套轻量的 `Windows` 截图与标注工具，覆盖截图、长截图、录屏、`OCR` 识别、标注与贴图。
 - [snow-shot](https://github.com/mg-chao/snow-shot) - 适用于 `Windows` 和 `macOS` 的免费开源截图与录屏工具。
 
 **[⬆️ 回到顶部 ](#github-gitee-优秀的开源项目)**
@@ -1634,7 +1639,6 @@
 - [Screenbox](https://github.com/huynhsontung/Screenbox) - 一款基于 `LibVLC` 的 `Windows` 媒体播放器。
 - [DeskBox](https://github.com/Tianyu199509/DeskBox) - 免费开源、本地优先的 `Windows 10/11` 桌面整理工具，提供原生质感的 `WinUI3` 格子。
 - [BrimDeck](https://github.com/MoFeng2223/BrimDeck)<sup>[<img height="18px" height="18px" src="https://res.wx.qq.com/a/wx_fed/assets/res/NTI4MWU5.ico" />](https://mp.weixin.qq.com/s/4TSdBFEIb6fNiQjPpDJJZA)</sup> - 一款 `Windows11` 上的灵动岛，在屏幕顶部集中显示 `AI` 编程工具的额度与用量、正在播放的音乐、系统读数和无线设备电量，并提供剪贴板记录与文件中转。
-- [SnowAir](https://github.com/CM-idea/SnowAir) - 一套轻量的 `Windows` 截图与标注工具，覆盖截图、长截图、录屏、`OCR` 识别、标注与贴图。
 
 **[⬆️ 回到顶部 ](#github-gitee-优秀的开源项目)**
 
