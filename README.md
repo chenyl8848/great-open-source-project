@@ -1014,6 +1014,7 @@
 ### 影视工具
 
 - [moyin-creator](https://github.com/MemeCalculate/moyin-creator) - `AI` 影视生产级工具，支持 `Seedance2.0`，剧本到成片全流程批量化。
+- [猫窝 Meow](https://github.com/upchr/meow) - `GPL-3.0` 开源跨端影视客户端，手机/电脑/电视/NAS 同源同进度，支持弹幕、直播、个人片库与投屏；导入 `TVBox` / `FongMi` / `CatVod` 源包即可播放。
 - [Pixelle-Video](https://github.com/AIDC-AI/Pixelle-Video)<sup>[<img height="18px" height="18px" src="https://res.wx.qq.com/a/wx_fed/assets/res/NTI4MWU5.ico" />](https://mp.weixin.qq.com/s/Cr-EtdGXt5amhz6V7ODL5Q)</sup> - `AI` 全自动短视频引擎。[在线文档](https://aidc-ai.github.io/Pixelle-Video/zh/)
 - [autoclip](https://github.com/zhouxiaoka/autoclip) - 开源 `AI` 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、`TikTok`、`Reels` 与 `YouTube Shorts`.
 - [waoowaoo](https://github.com/waooAI/waoowaoo) - 一款基于 `AI` 的图片与视频创作工作台，通过与右侧 `Assistant` 连续对话，在画布中上传、整理参考素材，生成并迭代作品。
