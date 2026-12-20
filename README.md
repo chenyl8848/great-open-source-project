@@ -1565,6 +1565,8 @@
 - [investing-for-beginners](https://github.com/xuchonglang/investing-for-beginners) - 一份面向中文投资者的公开投资入门指南，适合想从零开始了解美股、期权和加密货币，却不知道应该先学什么、怎样建立完整知识框架的人。
 - [HowToGetAlong](https://github.com/kkk-bot/HowToGetAlong) - 一份面向大学生和初入职场者的人情世故指南，讲清大学课堂里往往没有系统教过的相处方法、沟通技巧，以及进入社会后需要了解的规则与边界。[在线体验](https://kkk-bot.github.io/HowToGetAlong/)
 
+- [japanese-tea-brewing-and-caffeine-data](https://github.com/carrabre/japanese-tea-brewing-and-caffeine-data) - 基于 `MAFF`、`MEXT`、`USDA` 与 `CSPI` 官方基准整理的 `CC BY 4.0` 开源日本茶冲泡参数、咖啡因与茶氨酸数据及可打印 `PDF`/`PNG` 冲泡速查表，配套 13 个免登录在线冲泡与咖啡因计算工具。[在线体验](https://www.prefecturestea.com/japanese-tea-tools)
+
 **[⬆️ 回到顶部 ](#github-gitee-优秀的开源项目)**
 
 ## 软件项目
