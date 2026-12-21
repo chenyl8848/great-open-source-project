@@ -1149,6 +1149,7 @@
 - [lazyssh](https://github.com/Adembc/lazyssh) - 一个基于终端的交互式 SSH 管理器。
 - [Netcatty](https://github.com/binaricat/Netcatty)<sup>[<img height="18px" height="18px" src="https://res.wx.qq.com/a/wx_fed/assets/res/NTI4MWU5.ico" />](https://mp.weixin.qq.com/s/M9bppIQo7rbe1OXUljvvlg)</sup> - 一个基于 `Electron`、`React` 和 `xterm.js` 构建的现代化 `SSH` 客户端、`SFTP` 浏览器&终端管理器。[在线文档](https://netcatty.app/zh/docs/introduction/)
 - [motty](https://github.com/t8y2/motty) - 一个桌面 `SSH` 客户端。终端、`SFTP` 面板、端口转发、远程桌面和 `AI` 助手 放在同一个窗口里，一次会话既不用另开文件工具，也不用开浏览器标签页看屏幕。[在线文档](https://motty.page/zh/docs)
+- [MyXterm](https://github.com/adramelech/MyXterm) - 一款免费开源的跨平台 `SSH` 客户端和连接管理器，支持 `SSH/SFTP`、`RDP`、`VNC` 标签页、串口和隧道，可导入 `MobaXterm`/`PuTTY` 会话，基于 `Rust`，无需账号、无遥测。[官网](https://myxterm.org)
 
 **[⬆️ 回到顶部 ](#github-gitee-优秀的开源项目)**
 
