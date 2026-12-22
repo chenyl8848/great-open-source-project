@@ -1649,6 +1649,7 @@
 - [Pearcleaner](https://github.com/alienator88/Pearcleaner) - 一款免费开源的 Mac 应用清理工具，能够彻底卸载应用并清理残留文件。
 - [AirBattery](https://github.com/lihaoyun6/AirBattery) - 一款专为 `macOS` 设计的电量监控工具，能在 `Mac` 菜单栏实时显示 `iPhone`、`iPad`、`AirPods` 和 `Apple Watch` 等设备的电池电量。
 - [MacTools](https://github.com/ggbond268/MacTools) - 免费开源的 `macOS` 原生菜单栏工具集合。
+- [OverflowBar](https://github.com/EvanProgramming/OverflowBar) - 给 `Mac` 的**菜单栏**加一排，把不常用的图标拖到下面，点开还是原来那个菜单。[使用说明](https://overflowbar.top/zh/)
 
 **[⬆️ 回到顶部 ](#github-gitee-优秀的开源项目)**
 
