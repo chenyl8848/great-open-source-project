@@ -934,6 +934,7 @@
 - [search_with_lepton](https://github.com/leptonai/search_with_lepton) - 使用 `Lepton AI` 构建基于对话的快速搜索。[在线体验](https://search.lepton.run/)
 - [openui](https://github.com/wandb/openui) - 网页构建工具。[在线体验](https://openui.fly.dev/ai/new)
 - [MinerU](https://github.com/opendatalab/MinerU) - 一站式开源高质量数据提取工具，支持 `PDF`/网页/多格式电子书提取。[在线文档](https://opendatalab.com/docs/datasets/?channel=datasets)
+- [ReadAnyDoc](https://github.com/arpitpatel25/ReadAnyDoc) - 开源文档解析工具，将 `PDF`、扫描件、照片和 `Office` 文件转为 `Markdown` 与表格，或按字段抽取数据并标注页码和位置，默认使用 `Claude` 读取页面，也支持本地视觉模型。[在线文档](https://readanydoc.com/docs/)
 - [PDFMathTranslate](https://github.com/Byaidu/PDFMathTranslate) - 基于 `AI` 完整保留排版的 `PDF` 文档全文双语翻译，支持 `Google/DeepL/Ollama/OpenAI` 等服务，提供 `CLI`/`GUI`/`Docker`. [在线体验](https://pdf2zh.com/)
 - [cherry-studio](https://github.com/CherryHQ/cherry-studio)<sup>[<img height="18px" height="18px" src="https://res.wx.qq.com/a/wx_fed/assets/res/NTI4MWU5.ico" />](https://mp.weixin.qq.com/s/jDC6O6DOT3MMME930B7fIg)</sup> - 一款支持多个大语言模型（`LLM`）服务商的桌面客户端，兼容 `Windows`、`Mac` 和 `Linux` 系统。
 - [deepchat](https://github.com/ThinkInAIXYZ/deepchat)<sup>[<img height="18px" height="18px" src="https://res.wx.qq.com/a/wx_fed/assets/res/NTI4MWU5.ico" />](https://mp.weixin.qq.com/s/KQo0av9iilCDa6bo6RGkBw)</sup> - 一个连接强大 `AI` 与个人世界的智能助手。
