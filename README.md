@@ -1057,6 +1057,7 @@
 - [skills-manager](https://github.com/xingkongliang/skills-manager)<sup>[<img height="18px" height="18px" src="https://res.wx.qq.com/a/wx_fed/assets/res/NTI4MWU5.ico" />](https://mp.weixin.qq.com/s/CoOlw8YpDtJvHyQXny9gOg)</sup> - 一个应用，统一管理所有 `AI` 编程工具的 `Skills`.
 - [huashu-design](https://github.com/alchaincyf/huashu-design) - - 在你的 Agent 里打一句话，拿回一份能交付的设计。
 - [baoyu-skills](https://github.com/JimLiu/baoyu-skills)<sup>[<img height="18px" height="18px" src="https://res.wx.qq.com/a/wx_fed/assets/res/NTI4MWU5.ico" />](https://mp.weixin.qq.com/s/mNu824DNoyeVxIxbSm7gHw)</sup> - 宝玉分享的 AI Agent 技能集。
+- [healthvietnam.com](https://github.com/healthvietnam/healthvietnam.com) - 开放临床与营养知识库（`CC BY 4.0`），提供 5 个可安装 `SKILL.md` 医疗/营养技能、免认证远程 `MCP` 服务，以及 41 个临床计算器与 15 语言健康指南。[在线体验](https://healthvietnam.com/)
 
 **[⬆️ 回到顶部 ](#github-gitee-优秀的开源项目)**
 
