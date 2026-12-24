@@ -1905,6 +1905,8 @@
 - [tvbox18](https://github.com/qirenzhidao/tvbox18) - TV 宝盒接口。
 - [collect-txt](https://github.com/kimwang1978/collect-txt) - 直播视频源。
 - [freebie-radar](https://github.com/ZiChuanLan/freebie-radar) - 一款开箱即用的多兴趣信息聚合与精准推送工作台。[在线体验](https://radar.zichuanlan.top/) [在线文档](https://zichuanlan.github.io/freebie-radar/)
+- [awesome-open-source-apps](https://github.com/open-lists/awesome-open-source-apps) - 适用于 `macOS`、`Windows`、`Linux`、`Android` 和 `iOS` 的日常开源应用合集。
+- [awesome-dev-tools](https://github.com/open-lists/awesome-dev-tools) - 跨语言通用的开发者工具合集，涵盖命令行、`Git`、`API` 客户端、数据库、容器和隧道工具。
 
 **[⬆️ 回到顶部 ](#github-gitee-优秀的开源项目)**
 
