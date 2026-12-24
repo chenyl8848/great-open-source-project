@@ -1075,7 +1075,7 @@
 - [Codex-Dream-Skin](https://github.com/Fei-Away/Codex-Dream-Skin) - 给 `Codex` 桌面端换一张会呼吸的脸。
 - [Codex-X](https://github.com/yynxxxxx/Codex-X) - 一款面向 `OpenAI Codex` 桌面端/ `Codex CLI` 的跨平台桌面工具。
 - [open-code-review](https://github.com/alibaba/open-code-review) - 一款 `AI` 驱动的代码审查 `CLI` 工具，前身是阿里集团内部官方 `AI` 代码审查助手。
-- [Taskade CLI](https://github.com/taskade/cli) - `Taskade` 官方命令行工具，一条命令把 `Claude Code`、`Codex`、`Grok Build`（原 `Cursor`）或 `VS Code` 连接到 `Taskade` 托管的 `MCP` 服务器，并检查连接是否正常，`MIT` 协议。[在线文档](https://docs.taskade.com/developers/cli)
+- [Taskade CLI](https://github.com/taskade/cli) - `Taskade` 官方命令行工具，`plug` 命令把 `Claude Code`、`Codex`、`Grok Build`（原 `Cursor`）或 `VS Code` 连接到 `Taskade` 托管的 `MCP` 服务器，`doctor` 命令检查连接，使用时需要 `Taskade` 账号，`MIT` 协议。[在线文档](https://docs.taskade.com/developers/cli)
 
 **[⬆️ 回到顶部 ](#github-gitee-优秀的开源项目)**
 
