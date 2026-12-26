@@ -104,6 +104,7 @@
     - [语言学习](#语言学习)
     - [经典文学](#经典文学)
     - [生活技能](#生活技能)
+    - [教材教学](#教材教学)
   - [软件项目](#软件项目)
     - [多平台](#多平台)
     - [Windows 端](#windows-端)
@@ -562,7 +563,8 @@
 - [FreeTube](https://github.com/FreeTubeApp/FreeTube)<sup>[<img height="18px" height="18px" src="https://res.wx.qq.com/a/wx_fed/assets/res/NTI4MWU5.ico" />](https://mp.weixin.qq.com/s/dvRtbeXY0o0Hx6Jq3Vq1fQ)</sup> - 一款开源桌面 `YouTube` 播放器， 基于 `Electron`，支持 `Windows`、`Mac` 和 `Linux`.
 - [Stream-Tube-Desktop](https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop) - 一个用 `Rust` 编写的 `YouTube` 客户端，适用于 `Windows` 和 `Linux`.
 - [youtube-desktop](https://github.com/CN-Tower/youtube-desktop) - 基于 `Electron` 构建仿 B 站、`YouTube` 的第三方桌面客户端。
-- [MyDouyin](https://github.com/margbug01/MyDouyin) - 基于 `Go` 与 `MyGo` 构建的轻量原生桌面软件，在一个窗口内集成抖音、红果短剧、`TikTok`、哔哩哔哩、`YouTube`、人人视频、`TVBox` 影视与番茄小说八种模式。
+- [MyDouyin](https://github.com/margbug01/MyDouyin)<sup>[<img height="18px" height="18px" src="https://res.wx.qq.com/a/wx_fed/assets/res/NTI4MWU5.ico" />](https://mp.weixin.qq.com/s/fNw8wQWF2i6OJf6hds3Xtg)</sup> - 基于 `Go` 与 `MyGo` 构建的轻量原生桌面软件，在一个窗口内集成抖音、红果短剧、`TikTok`、哔哩哔哩、`YouTube`、人人视频、`TVBox` 影视与番茄小说八种模式。
+- [hongguo-drama](https://github.com/jackotom/hongguo-drama) - 一个桌面应用，完成找剧、沉浸刷剧、AI 自检修复、账号同步、多线程下载与整剧合并，原生聚合红果、西饭、河马、海外短剧与自定义播放源。
 
 **[⬆️ 回到顶部 ](#github-gitee-优秀的开源项目)**
 
@@ -1019,6 +1021,7 @@
 - [autoclip](https://github.com/zhouxiaoka/autoclip) - 开源 `AI` 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、`TikTok`、`Reels` 与 `YouTube Shorts`.
 - [waoowaoo](https://github.com/waooAI/waoowaoo) - 一款基于 `AI` 的图片与视频创作工作台，通过与右侧 `Assistant` 连续对话，在画布中上传、整理参考素材，生成并迭代作品。
 - [huobao-drama](https://github.com/chatfire-AI/huobao-drama) - 一个基于 `AI` 的短剧自动化生产平台，实现从剧本生成、角色设计、分镜制作到视频合成的全流程自动化。
+- [kukkiri](https://github.com/treehog2/kukkiri) - 恢复马赛克视频。
 
 **[⬆️ 回到顶部 ](#github-gitee-优秀的开源项目)**
 
@@ -1035,6 +1038,7 @@
 - [chat-demo](https://github.com/deepseek-ai/chat-demo) - 克隆高仿 `DeepSeek` 官网网页的聊天界面，无需应用后端，浏览器直接配置 Api Key 即可使用。[在线体验](https://deepseek-ai.github.io/chat-demo/)
 - [MonkeyAI](https://github.com/chaitin/MonkeyAI) - 一款面向团队的开源 `AI` 办公工作台。[在线体验](https://admin.demo.work.baizhi.cloud/login) [在线文档](https://work.docs.baizhi.cloud/)
 - [LangBot](https://github.com/langbot-app/LangBot) - 把 `AI` 助手接进微信、`QQ`、飞书、钉钉、`Slack`、`Discord` 等聊天软件，帮你照看社群、分担团队杂事、回答客户问题。开源，可以自己部署，也可以直接在线用。[在线体验](https://cloud.langbot.app/login) [在线文档](https://langbot.app/docs/zh/insight/guide/)
+- [bisheng](https://github.com/dataelement/bisheng) - 一款开源的企业级一站式 `Agent` 平台，专注办公效率与企业 `AI` 应用落地。
 
 **[⬆️ 回到顶部 ](#github-gitee-优秀的开源项目)**
 
@@ -1126,6 +1130,7 @@
 - [zoonavigator](https://github.com/elkozmon/zoonavigator) - 基于 Web 的 ZooKeeper 用户界面。[在线文档](https://zoonavigator.elkozmon.com/en/latest/)
 - [port-killer](https://github.com/productdevbook/port-killer)<sup>[<img height="18px" height="18px" src="https://res.wx.qq.com/a/wx_fed/assets/res/NTI4MWU5.ico" />](https://mp.weixin.qq.com/s/iMRXylkU8yk4jdk2h20zmA)</sup> - 一个强大的、专为开发者打造的跨平台端口管理工具。
 - [navop](https://github.com/feigeCode/navop)<sup>[<img height="18px" height="18px" src="https://res.wx.qq.com/a/wx_fed/assets/res/NTI4MWU5.ico" />](https://mp.weixin.qq.com/s/pl3Ghqx209DapygLs5YluQ)</sup> - 数据库、`SSH`、`SFTP`、终端、远程桌面、监控与 `AI` 一体化的原生桌面工作台。
+- [Lithe-IDEA](https://github.com/1lck/Lithe-IDEA) - 一款基于 `Viva`（Go 原生工作台）+ `Rust Core` 重构的插件化、可插拔跨平台原生 `IDE`.
 
 **[⬆️ 回到顶部 ](#github-gitee-优秀的开源项目)**
 
@@ -1354,8 +1359,8 @@
 - [QuickRecorder](https://github.com/lihaoyun6/QuickRecorder) - 多功能、轻量化、高性能的 `MacOS` **屏幕录制**工具。
 - [bilirec](https://github.com/bilirec/bilirec) - 专为低配设备优化的 B 站直播录制与回放一体化工具，可在手机上运行。[在线文档](https://www.bilirec.org/zh-cn/)
 - [OhMyShot](https://github.com/MMFoundation/OhMyShot) - 一款原生 `macOS` **截图与录屏**工具，支持滚动截图、标注、贴图和端侧离线 `OCR`（公式转 `LaTeX`、表格识别），兼容 `CleanShot X` 的 `URL` 命令。[在线体验](https://www.ohmyshot.org/zh/)
-- [SnowAir](https://github.com/CM-idea/SnowAir) - 一套轻量的 `Windows` 截图与标注工具，覆盖截图、长截图、录屏、`OCR` 识别、标注与贴图。
-- [snow-shot](https://github.com/mg-chao/snow-shot) - 适用于 `Windows` 和 `macOS` 的免费开源截图与录屏工具。
+- [SnowAir](https://github.com/CM-idea/SnowAir)<sup>[<img height="18px" height="18px" src="https://res.wx.qq.com/a/wx_fed/assets/res/NTI4MWU5.ico" />](https://mp.weixin.qq.com/s/hDqWJU3cUFT2JbNZKBjA3Q)</sup> - 一套轻量的 `Windows` 截图与标注工具，覆盖截图、长截图、录屏、`OCR` 识别、标注与贴图。
+- [snow-shot](https://github.com/mg-chao/snow-shot)<sup>[<img height="18px" height="18px" src="https://res.wx.qq.com/a/wx_fed/assets/res/NTI4MWU5.ico" />](https://mp.weixin.qq.com/s/hDqWJU3cUFT2JbNZKBjA3Q)</sup> - 适用于 `Windows` 和 `macOS` 的免费开源截图与录屏工具。
 
 **[⬆️ 回到顶部 ](#github-gitee-优秀的开源项目)**
 
@@ -1569,6 +1574,14 @@
 
 **[⬆️ 回到顶部 ](#github-gitee-优秀的开源项目)**
 
+### 教材教学
+
+- [hamulete](https://github.com/hoochanlon/hamulete) - 国立台湾大学、新加坡国立大学、早稻田大学、东京大学，中央研究院（台湾）以及中国重点高校及科研机构，社科、经济、数学、博弈论、哲学、系统工程类学术论文等知识库。[在线体验](https://hoochanlon.github.io/hamulete/)
+- [ChinaTextbook](https://github.com/TapXWorld/ChinaTextbook) - 所有小初高、大学 `PDF` 教材。
+- [cn-math-taxonomy](https://github.com/xiaoyang111222/cn-math-taxonomy) - 中小学 11 学科知识图谱数据集。[在线体验](https://math.pansgo.com/)
+
+**[⬆️ 回到顶部 ](#github-gitee-优秀的开源项目)**
+
 ## 软件项目
 
 ### 多平台
@@ -1641,6 +1654,7 @@
 - [Screenbox](https://github.com/huynhsontung/Screenbox) - 一款基于 `LibVLC` 的 `Windows` 媒体播放器。
 - [DeskBox](https://github.com/Tianyu199509/DeskBox) - 免费开源、本地优先的 `Windows 10/11` 桌面整理工具，提供原生质感的 `WinUI3` 格子。
 - [BrimDeck](https://github.com/MoFeng2223/BrimDeck)<sup>[<img height="18px" height="18px" src="https://res.wx.qq.com/a/wx_fed/assets/res/NTI4MWU5.ico" />](https://mp.weixin.qq.com/s/4TSdBFEIb6fNiQjPpDJJZA)</sup> - 一款 `Windows11` 上的灵动岛，在屏幕顶部集中显示 `AI` 编程工具的额度与用量、正在播放的音乐、系统读数和无线设备电量，并提供剪贴板记录与文件中转。
+- [Argus](https://github.com/Ray-lea/Argus) - 快速、现代、信息丰富的 `Windows` 任务管理器。
 
 **[⬆️ 回到顶部 ](#github-gitee-优秀的开源项目)**
 
@@ -1881,7 +1895,6 @@
 - [ins](https://github.com/zhaoolee/ins) - 开源灵感数据库，免费无广告。
 - [awesome-github-vue](https://github.com/opendigg/awesome-github-vue) - `Vue` 相关开源项目库汇总。
 - [awesome-free-chatgpt](https://github.com/LiLittleCat/awesome-free-chatgpt) - 免费的 `ChatGPT` 镜像网站列表。
-- [hamulete](https://github.com/hoochanlon/hamulete) - 国立台湾大学、新加坡国立大学、早稻田大学、东京大学，中央研究院（台湾）以及中国重点高校及科研机构，社科、经济、数学、博弈论、哲学、系统工程类学术论文等知识库。[在线体验](https://hoochanlon.github.io/hamulete/)
 - [OneFile](https://github.com/521xueweihan/OneFile) - 汇集了一个文件、运行简单、一看就懂的开源项目。
 - [awesome-github-wechat-weapp](https://github.com/opendigg/awesome-github-wechat-weapp) - 微信小程序开源项目库汇总。
 - [RedTeamNotes](https://github.com/biggerduck/RedTeamNotes) - 红队笔记。
@@ -1895,7 +1908,6 @@
 - [awesome-vscode](https://github.com/viatsko/awesome-vscode) - `VS Code` 插件集合项目。
 - [awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) - 各种基于大语言模型（`LLM`）的 `APP` 合集。
 - [awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin)<sup>[<img height="18px" height="18px" src="https://res.wx.qq.com/a/wx_fed/assets/res/NTI4MWU5.ico" />](https://mp.weixin.qq.com/s/mIV5YS7CIu50FZASqWsrNQ)</sup> - `DeepSeek Harness` 插件精选列表。
-- [ChinaTextbook](https://github.com/TapXWorld/ChinaTextbook) - 所有小初高、大学 `PDF` 教材。
 - [RollToolsApi](https://github.com/MZCretin/RollToolsApi) - 一个提供开发中常用数据的一个稳定聚合 `Api` 接口源。[在线文档](https://www.mxnzp.com/doc/list)
 - [awesome-nodejs](https://github.com/sindresorhus/awesome-nodejs) - 整理优秀的 `Node.js` 项目和资源。
 - [awesome](https://github.com/sindresorhus/awesome) - 各种有趣主题的开源项目合集。
