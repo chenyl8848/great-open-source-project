@@ -892,6 +892,7 @@
 
 ### 网络项目
 
+- [Proxy Workbench](https://github.com/DavidVoitenko/proxy-workbench) - 自动寻找免费代理和免费 VPN 服务器，逐个检测，把能用的交给你。
 - [SafeLine](https://github.com/chaitin/SafeLine)<sup>[<img height="18px" height="18px" src="https://res.wx.qq.com/a/wx_fed/assets/res/NTI4MWU5.ico" />](https://mp.weixin.qq.com/s/bwmogiypPsk55LHnHAlcrA)</sup> - 一款足够简单、足够好用、足够强的免费 `WAF`。[在线体验](https://demo.waf-ce.chaitin.cn:9443/dashboard)
 - [SamWaf](https://github.com/samwafgo/SamWaf)<sup>[<img height="18px" height="18px" src="https://res.wx.qq.com/a/wx_fed/assets/res/NTI4MWU5.ico" />](https://mp.weixin.qq.com/s/pYgTmLujCu6k1B0JsE-fvA)</sup> - 一款开源轻量级的网站**应用防火墙**。[在线文档](https://doc.samwaf.com/)
 - [aaWAF](https://github.com/aaPanel/aaWAF) - 堡塔云 `WAF`, 宝塔免费的私有云网站应用防火墙，基于 `Docker/Nginx/Lua` 开发。[在线体验](https://btwaf-demo.bt.cn:8379/dashboard) [在线文档](https://www.kancloud.cn/kern123/cloudwaf/3217243)
