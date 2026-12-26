@@ -1075,6 +1075,7 @@
 - [Codex-Dream-Skin](https://github.com/Fei-Away/Codex-Dream-Skin) - 给 `Codex` 桌面端换一张会呼吸的脸。
 - [Codex-X](https://github.com/yynxxxxx/Codex-X) - 一款面向 `OpenAI Codex` 桌面端/ `Codex CLI` 的跨平台桌面工具。
 - [open-code-review](https://github.com/alibaba/open-code-review) - 一款 `AI` 驱动的代码审查 `CLI` 工具，前身是阿里集团内部官方 `AI` 代码审查助手。
+- [Piⁿ（Pi-n）](https://github.com/zhexusun10/Pi-n) - 基于 `Pi` 的开源桌面编程助手，精简系统提示词以降低首轮上下文开销，可在对话旁审查代码差异和运行测试。
 
 **[⬆️ 回到顶部 ](#github-gitee-优秀的开源项目)**
 
