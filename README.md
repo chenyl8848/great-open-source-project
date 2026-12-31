@@ -1160,6 +1160,7 @@
 - [lazyssh](https://github.com/Adembc/lazyssh) - 一个基于终端的交互式 SSH 管理器。
 - [Netcatty](https://github.com/binaricat/Netcatty)<sup>[<img height="18px" height="18px" src="https://res.wx.qq.com/a/wx_fed/assets/res/NTI4MWU5.ico" />](https://mp.weixin.qq.com/s/M9bppIQo7rbe1OXUljvvlg)</sup> - 一个基于 `Electron`、`React` 和 `xterm.js` 构建的现代化 `SSH` 客户端、`SFTP` 浏览器&终端管理器。[在线文档](https://netcatty.app/zh/docs/introduction/)
 - [motty](https://github.com/t8y2/motty) - 一个桌面 `SSH` 客户端。终端、`SFTP` 面板、端口转发、远程桌面和 `AI` 助手 放在同一个窗口里，一次会话既不用另开文件工具，也不用开浏览器标签页看屏幕。[在线文档](https://motty.page/zh/docs)
+- [AstraDesk](https://github.com/Moresyl/AstraDesk) - 通过本机 `RDP` 子会话运行独立的 `Windows` 桌面，支持切换键鼠接管，也可通过 `MCP` 让编程助手操作桌面应用。[使用指南](https://github.com/Moresyl/AstraDesk/blob/main/docs/USAGE.md)
 
 **[⬆️ 回到顶部 ](#github-gitee-优秀的开源项目)**
 
