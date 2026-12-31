@@ -1367,6 +1367,7 @@
 - [OhMyShot](https://github.com/MMFoundation/OhMyShot) - 一款原生 `macOS` **截图与录屏**工具，支持滚动截图、标注、贴图和端侧离线 `OCR`（公式转 `LaTeX`、表格识别），兼容 `CleanShot X` 的 `URL` 命令。[在线体验](https://www.ohmyshot.org/zh/)
 - [SnowAir](https://github.com/CM-idea/SnowAir)<sup>[<img height="18px" height="18px" src="https://res.wx.qq.com/a/wx_fed/assets/res/NTI4MWU5.ico" />](https://mp.weixin.qq.com/s/hDqWJU3cUFT2JbNZKBjA3Q)</sup> - 一套轻量的 `Windows` 截图与标注工具，覆盖截图、长截图、录屏、`OCR` 识别、标注与贴图。
 - [snow-shot](https://github.com/mg-chao/snow-shot)<sup>[<img height="18px" height="18px" src="https://res.wx.qq.com/a/wx_fed/assets/res/NTI4MWU5.ico" />](https://mp.weixin.qq.com/s/hDqWJU3cUFT2JbNZKBjA3Q)</sup> - 适用于 `Windows` 和 `macOS` 的免费开源截图与录屏工具。
+- [Kiri](https://github.com/yuxino/Kiri) - 支持 `macOS`、`Windows` 和 `Linux` 的截图与录屏工具，框选文字后默认在本机识别。
 
 **[⬆️ 回到顶部 ](#github-gitee-优秀的开源项目)**
 
