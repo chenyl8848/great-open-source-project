@@ -889,6 +889,7 @@
 - [tianji](https://github.com/msgbyte/tianji) - 一款开源的轻量级监控与洞察工具。[在线文档](https://tianji.dev/zh-Hans/docs/intro)
 - [ServerKit](https://github.com/jhd3197/ServerKit)<sup>[<img height="18px" height="18px" src="https://res.wx.qq.com/a/wx_fed/assets/res/NTI4MWU5.ico" />](https://mp.weixin.qq.com/s/fbx1SH17YEJ1uoB-LYx9qQ)</sup> - 一款轻量、现代的服务器控制面板，用于管理 `Web` 应用、数据库、 `Docker` 容器和安全策略。、
 - [casos](https://github.com/casosorg/casos)<sup>[<img height="18px" height="18px" src="https://res.wx.qq.com/a/wx_fed/assets/res/NTI4MWU5.ico" />](https://mp.weixin.qq.com/s/w9SP0otSg2beX6afWvd1Fg)</sup> - 一个基于 `Kubernetes` 构建的云操作系统，提供一个带 `Web` 界面和应用商店的可用集群。
+- [LogBrew CLI](https://github.com/LogBrewCo/cli) - 基于 `Rust` 开发的 `MIT` 开源应用监控与日志 `CLI`，支持在终端查询生产错误、结构化日志、分布式追踪、指标与产品分析，并可通过 `MCP` 接入各类 `AI` 编程助手，提供慷慨的免费额度且无需绑卡。[在线文档](https://docs.logbrew.co/zh-Hans/guides/cli) [官网](https://logbrew.co/zh-Hans)
 
 **[⬆️ 回到顶部 ](#github-gitee-优秀的开源项目)**
 
