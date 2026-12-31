@@ -1083,6 +1083,7 @@
 - [Codex-Dream-Skin](https://github.com/Fei-Away/Codex-Dream-Skin) - 给 `Codex` 桌面端换一张会呼吸的脸。
 - [Codex-X](https://github.com/yynxxxxx/Codex-X) - 一款面向 `OpenAI Codex` 桌面端/ `Codex CLI` 的跨平台桌面工具。
 - [open-code-review](https://github.com/alibaba/open-code-review) - 一款 `AI` 驱动的代码审查 `CLI` 工具，前身是阿里集团内部官方 `AI` 代码审查助手。
+- [CodeNomad](https://github.com/NeuralNomadsAI/CodeNomad) - 一款基于 `Rust` 构建的 `OpenCode` 多平台开源客户端与后台服务（`MIT`），支持多项目并行、`Git worktree` 隔离、`HTTPS` 手机远程审批与多任务协作。
 
 **[⬆️ 回到顶部 ](#github-gitee-优秀的开源项目)**
 
