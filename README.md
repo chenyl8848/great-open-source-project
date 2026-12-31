@@ -104,7 +104,7 @@
     - [语言学习](#语言学习)
     - [经典文学](#经典文学)
     - [生活技能](#生活技能)
-    - [教材教学](#教材教学)
+    - [教育教学](#教育教学)
   - [软件项目](#软件项目)
     - [多平台](#多平台)
     - [Windows 端](#windows-端)
@@ -361,6 +361,7 @@
 - [snapdom](https://github.com/zumerlab/snapdom) - 将网页元素变成图片（截图）的工具库。[在线体验](https://zumerlab.github.io/snapdom/)
 - [signature_pad](https://github.com/szimek/signature_pad) - 一个用于绘制平滑签名的 `JavaScript` 库。[在线体验](https://szimek.github.io/signature_pad/)
 - [hanzi-writer](https://github.com/chanind/hanzi-writer) - 一款用于展示汉字笔画顺序和交互式书写练习的 `JavaScript` 库，支持简/繁体字、调节播放速度、循环方式、实时检查笔画正确性等功能。[在线体验](https://hanziwriter.org/demo.html) [在线文档](https://hanziwriter.org/)
+- [bento](https://github.com/nyblnet/bento) - 一款开箱即用的幻灯片制作工具，将编辑器、播放器和文稿内容全部装进一个 `HTML` 文件，用浏览器打开即可编辑和演示。[在线体验](https://bento.page/slides/)
 
 **[⬆️ 回到顶部 ](#github-gitee-优秀的开源项目)**
 
@@ -734,6 +735,7 @@
 - [spotube](https://github.com/KRTirtho/spotube) - 一个开源跨多系统的**音乐播放器**客户端。
 - [SPlayer](https://github.com/imsyy/SPlayer)<sup>[<img height="18px" height="18px" src="https://res.wx.qq.com/a/wx_fed/assets/res/NTI4MWU5.ico" />](https://mp.weixin.qq.com/s/L7ByCbt0PuCxXjALwk-V_Q)</sup> - 一个简约的音乐播放器，支持逐字歌词、下载歌曲、展示评论区、音乐云盘及歌单管理、音乐频谱、移动端基础适配。
 - [Mineradio](https://github.com/XxHuberrr/Mineradio)<sup>[<img height="18px" height="18px" src="https://res.wx.qq.com/a/wx_fed/assets/res/NTI4MWU5.ico" />](https://mp.weixin.qq.com/s/W0lmGpjBJdUDWJt8SAvT2Q)</sup> - 一款 Windows 桌面沉浸式音乐播放器，把搜索播放、歌词舞台、粒子视觉、3D 歌单架和完整桌面模式组合成一个更接近现场感的私人音乐空间。
+- [Mochy-Music](https://github.com/realidkroo/Mochy-Music) - 一款用 `Kotlin` 开发的 `Android` 音乐播放器，无需登录即可搜索和播放歌曲。
 
 **[⬆️ 回到顶部 ](#github-gitee-优秀的开源项目)**
 
@@ -782,7 +784,7 @@
 - [localsend](https://github.com/localsend/localsend) - 文件共享开源工具。
 - [file-transfer-go](https://github.com/MatrixSeven/file-transfer-go) - `Go` + `React` 开发的端到端 `WebRTC` 的文件/文字传输、桌面共享工具，安全，隐私，数据不经过服务器。[在线体验](https://transfer.52python.cn/?type=webrtc&mode=send)
 - [plain-app](https://github.com/plainhub/plain-app)<sup>[<img height="18px" height="18px" src="https://res.wx.qq.com/a/wx_fed/assets/res/NTI4MWU5.ico" />](https://mp.weixin.qq.com/s/pXQ2RSGh76iQ1xhh8f0pDQ)</sup> - 一款开源安卓应用，可让您通过网页浏览器安全地管理手机，通过简洁易用的界面，访问文件、媒体、联系人、短信、通话记录等。
-- [nectarlink](https://github.com/thtbee/nectarlink) - 一款面向安卓手机和电脑的开源协同工具。[在线文档](https://nectarlink.org/docs/)
+- [nectarlink](https://github.com/thtbee/nectarlink)<sup>[<img height="18px" height="18px" src="https://res.wx.qq.com/a/wx_fed/assets/res/NTI4MWU5.ico" />](https://mp.weixin.qq.com/s/j8LzActPpG8mDu6fm4d-5g)</sup> - 一款面向安卓手机和电脑的开源协同工具。[在线文档](https://nectarlink.org/docs/)
 
 **[⬆️ 回到顶部 ](#github-gitee-优秀的开源项目)**
 
@@ -1061,6 +1063,8 @@
 - [skills-manager](https://github.com/xingkongliang/skills-manager)<sup>[<img height="18px" height="18px" src="https://res.wx.qq.com/a/wx_fed/assets/res/NTI4MWU5.ico" />](https://mp.weixin.qq.com/s/CoOlw8YpDtJvHyQXny9gOg)</sup> - 一个应用，统一管理所有 `AI` 编程工具的 `Skills`.
 - [huashu-design](https://github.com/alchaincyf/huashu-design) - - 在你的 Agent 里打一句话，拿回一份能交付的设计。
 - [baoyu-skills](https://github.com/JimLiu/baoyu-skills)<sup>[<img height="18px" height="18px" src="https://res.wx.qq.com/a/wx_fed/assets/res/NTI4MWU5.ico" />](https://mp.weixin.qq.com/s/mNu824DNoyeVxIxbSm7gHw)</sup> - 宝玉分享的 AI Agent 技能集。
+- [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) - 一个为跨多平台和框架构建专业 `UI/UX` 提供设计智能的 `AI` 技能。
+- [unslop](https://github.com/heydamir/unslop) - 一款专为 `AI` 编程助手打造的界面设计技能，能够将 `AI` 味十足的 `UI` 改造成有产品特色的界面。
 
 **[⬆️ 回到顶部 ](#github-gitee-优秀的开源项目)**
 
@@ -1150,6 +1154,8 @@
 - [tigervnc](https://github.com/TigerVNC/tigervnc) - 一款高性能、跨平台的 `VNC` 客户端和服务器，基于 `RealVNC 4` 和 `X.org` 代码库开发，专门用于远程访问和控制计算机。
 - [rustdesk](https://github.com/rustdesk/rustdesk) - 远程支持和远程桌面软件，开箱即用，无需任何配置。
 - [crossdesk](https://github.com/kunkundi/crossdesk) - 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。[在线文档](https://xmake.io/zh/guide/quick-start.html)
+- [OpenUU](https://github.com/onekb/OpenUU) - 免费开源的远程控制工具：可以把另一台电脑上的单个软件，作为一个真正的窗口放到你的屏幕上。
+- [tailremote](https://github.com/LewisOrton/tailremote) - 无需客户端的跨平台远程桌面工具。
 - [GMSSH](https://github.com/GMSSH/GMSSH)<sup>[<img height="18px" height="18px" src="https://res.wx.qq.com/a/wx_fed/assets/res/NTI4MWU5.ico" />](https://mp.weixin.qq.com/s/7nkiyuaZE86NZQHBDsYK4Q)</sup> - 一款桌面级 `AI` 运维系统，为 `Linux` 服务器提供基于类 `Windows` 的桌面级可视化管理体验。[在线体验](https://web.gmssh.com/newweb/)
 - [lazyssh](https://github.com/Adembc/lazyssh) - 一个基于终端的交互式 SSH 管理器。
 - [Netcatty](https://github.com/binaricat/Netcatty)<sup>[<img height="18px" height="18px" src="https://res.wx.qq.com/a/wx_fed/assets/res/NTI4MWU5.ico" />](https://mp.weixin.qq.com/s/M9bppIQo7rbe1OXUljvvlg)</sup> - 一个基于 `Electron`、`React` 和 `xterm.js` 构建的现代化 `SSH` 客户端、`SFTP` 浏览器&终端管理器。[在线文档](https://netcatty.app/zh/docs/introduction/)
@@ -1574,11 +1580,13 @@
 
 **[⬆️ 回到顶部 ](#github-gitee-优秀的开源项目)**
 
-### 教材教学
+### 教育教学
 
 - [hamulete](https://github.com/hoochanlon/hamulete) - 国立台湾大学、新加坡国立大学、早稻田大学、东京大学，中央研究院（台湾）以及中国重点高校及科研机构，社科、经济、数学、博弈论、哲学、系统工程类学术论文等知识库。[在线体验](https://hoochanlon.github.io/hamulete/)
 - [ChinaTextbook](https://github.com/TapXWorld/ChinaTextbook) - 所有小初高、大学 `PDF` 教材。
 - [cn-math-taxonomy](https://github.com/xiaoyang111222/cn-math-taxonomy) - 中小学 11 学科知识图谱数据集。[在线体验](https://math.pansgo.com/)
+- [ohmwork](https://github.com/linjiejim/ohmwork) - 交互式电子电路学堂，用可以动手拨弄的仿真学电路。[在线体验](https://ohmwork.linjiejim.com/)
+- [zx-study](https://github.com/132465798a/zx-study) - 面向小学 1-6 年级的本地桌面学习平台。
 
 **[⬆️ 回到顶部 ](#github-gitee-优秀的开源项目)**
 
@@ -1630,6 +1638,7 @@
 - [Habo](https://github.com/xpavle00/Habo) - 一款注重隐私的习惯追踪器，采用 `Flutter` 构建，支持 `iOS` 和 `Android` 系统。
 - [WindInput](https://github.com/huanfeng/WindInput) - 轻量、快速、可定制的开源中文输入法。
 - [disktree](https://github.com/tobi/disktree)<sup>[<img height="18px" height="18px" src="https://res.wx.qq.com/a/wx_fed/assets/res/NTI4MWU5.ico" />](https://mp.weixin.qq.com/s/4oYUaOl_efb4Zx1lJionrA)</sup> - 一款轻量的磁盘清理工具。
+- [kestray](https://github.com/Ciao1019/kestray) - 一款基于 `Go` 与 `MyGo Native UI` 原生构建、完全运行在本机的桌面搜索客户端，按下快捷键，文件名、文档正文、图片文字、语义内容、录音原话与视频字幕毫秒直达。
 
 **[⬆️ 回到顶部 ](#github-gitee-优秀的开源项目)**
 
@@ -1655,6 +1664,7 @@
 - [DeskBox](https://github.com/Tianyu199509/DeskBox) - 免费开源、本地优先的 `Windows 10/11` 桌面整理工具，提供原生质感的 `WinUI3` 格子。
 - [BrimDeck](https://github.com/MoFeng2223/BrimDeck)<sup>[<img height="18px" height="18px" src="https://res.wx.qq.com/a/wx_fed/assets/res/NTI4MWU5.ico" />](https://mp.weixin.qq.com/s/4TSdBFEIb6fNiQjPpDJJZA)</sup> - 一款 `Windows11` 上的灵动岛，在屏幕顶部集中显示 `AI` 编程工具的额度与用量、正在播放的音乐、系统读数和无线设备电量，并提供剪贴板记录与文件中转。
 - [Argus](https://github.com/Ray-lea/Argus) - 快速、现代、信息丰富的 `Windows` 任务管理器。
+- [PecoFence](https://github.com/DayuanJiang/PecoFence) - 免费、开源的 `Windows 11` 和 10 桌面整理工具，可以替代 `Stardock Fences`.
 
 **[⬆️ 回到顶部 ](#github-gitee-优秀的开源项目)**
 
