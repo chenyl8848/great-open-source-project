@@ -1568,6 +1568,7 @@
 - [lixiaolai](https://github.com/riba2534/lixiaolai) - 笑来作品集在线阅读，包含：《财富自由之路》、《财富的真相》、《让时间陪你慢慢变富》、《思考的真相》、《专注的真相》、《韭菜的自我修养》。[在线体验](https://xiaolai.fate.red/)
 - [jiangshan-map](https://github.com/DeanChensj/jiangshan-map) -  一幅可以拖动时间、点城读史、追随古人足迹的中国历史交互舆图（公元前 403 年三家分晋 — 今）。[在线体验](https://deanchen.me/jiangshan-map/)
 - [chinese-history-atlas](https://github.com/zinging/chinese-history-atlas) - 帝王谱系、思想源流、诗词鉴赏、格物致知、神话异志，五条线并排展开，把一个时代的权力、思想、审美、工艺与想象，重新接回同一张网里。[在线体验](https://zinging.github.io/chinese-history-atlas/web/)
+- [Dream-of-the-Red-Chamber-Emotional-Map](https://github.com/yuzhang-zhong/Dream-of-the-Red-Chamber-Emotional-Map) - 红楼梦情绪地景图，按 120 回对照大观园院落、人物行踪和情绪注解，需本地运行。[在线文档](https://yuzhang-zhong.github.io/Dream-of-the-Red-Chamber-Emotional-Map/zh/)
 
 **[⬆️ 回到顶部 ](#github-gitee-优秀的开源项目)**
 
