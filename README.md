@@ -1041,6 +1041,7 @@
 - [MonkeyAI](https://github.com/chaitin/MonkeyAI) - 一款面向团队的开源 `AI` 办公工作台。[在线体验](https://admin.demo.work.baizhi.cloud/login) [在线文档](https://work.docs.baizhi.cloud/)
 - [LangBot](https://github.com/langbot-app/LangBot) - 把 `AI` 助手接进微信、`QQ`、飞书、钉钉、`Slack`、`Discord` 等聊天软件，帮你照看社群、分担团队杂事、回答客户问题。开源，可以自己部署，也可以直接在线用。[在线体验](https://cloud.langbot.app/login) [在线文档](https://langbot.app/docs/zh/insight/guide/)
 - [bisheng](https://github.com/dataelement/bisheng) - 一款开源的企业级一站式 `Agent` 平台，专注办公效率与企业 `AI` 应用落地。
+- [A7s Builder](https://github.com/A7s-AI/a7s-builder) - MIT 开源的 `Cloudflare` 原生全栈 `AI` 产品脚手架，面向 `Codex`、`Orca`、`Claude Code` 等编程 `Agent`，内置 `Workers`/`D1`/`R2`、`cf CLI`、多支付网关、8 语与增长分析闭环。[在线体验](https://builder.a7s.ai/zh/) [在线文档](https://github.com/A7s-AI/a7s-builder/blob/main/README.zh-CN.md)
 
 **[⬆️ 回到顶部 ](#github-gitee-优秀的开源项目)**
 
