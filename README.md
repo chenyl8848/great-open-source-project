@@ -1084,6 +1084,7 @@
 - [Codex-X](https://github.com/yynxxxxx/Codex-X) - 一款面向 `OpenAI Codex` 桌面端/ `Codex CLI` 的跨平台桌面工具。
 - [open-code-review](https://github.com/alibaba/open-code-review) - 一款 `AI` 驱动的代码审查 `CLI` 工具，前身是阿里集团内部官方 `AI` 代码审查助手。
 - [CodeNomad](https://github.com/NeuralNomadsAI/CodeNomad) - 一款基于 `Rust` 构建的 `OpenCode` 多平台开源客户端与后台服务（`MIT`），支持多项目并行、`Git worktree` 隔离、`HTTPS` 手机远程审批与多任务协作。
+- [Alook](https://github.com/alookai/alook) - 开源（`Apache-2.0`）多人 AI 团队协作聊天平台，支持无限成员与零席位费团队沟通，并可通过本机守护进程接入 `Claude Code`、`Codex`、`OpenCode`、`Cursor CLI` 等本地编程助手，在共享频道与手机/网页端协同协作。[官网](https://alook.ai/ai-team-chat)
 
 **[⬆️ 回到顶部 ](#github-gitee-优秀的开源项目)**
 
