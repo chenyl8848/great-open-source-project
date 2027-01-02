@@ -1369,6 +1369,7 @@
 - [SnowAir](https://github.com/CM-idea/SnowAir)<sup>[<img height="18px" height="18px" src="https://res.wx.qq.com/a/wx_fed/assets/res/NTI4MWU5.ico" />](https://mp.weixin.qq.com/s/hDqWJU3cUFT2JbNZKBjA3Q)</sup> - 一套轻量的 `Windows` 截图与标注工具，覆盖截图、长截图、录屏、`OCR` 识别、标注与贴图。
 - [snow-shot](https://github.com/mg-chao/snow-shot)<sup>[<img height="18px" height="18px" src="https://res.wx.qq.com/a/wx_fed/assets/res/NTI4MWU5.ico" />](https://mp.weixin.qq.com/s/hDqWJU3cUFT2JbNZKBjA3Q)</sup> - 适用于 `Windows` 和 `macOS` 的免费开源截图与录屏工具。
 - [Kiri](https://github.com/yuxino/Kiri) - 支持 `macOS`、`Windows` 和 `Linux` 的截图与录屏工具，框选文字后默认在本机识别。
+- [ItsPaint](https://github.com/joshlin2201/itspaint) - 一款原生 `macOS` **截图标注**工具，支持自动编号的步骤标记、箭头、文字、聚光灯和本机抠图，应用沙盒不申请任何网络权限。
 
 **[⬆️ 回到顶部 ](#github-gitee-优秀的开源项目)**
 
