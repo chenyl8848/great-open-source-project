@@ -1136,6 +1136,7 @@
 - [port-killer](https://github.com/productdevbook/port-killer)<sup>[<img height="18px" height="18px" src="https://res.wx.qq.com/a/wx_fed/assets/res/NTI4MWU5.ico" />](https://mp.weixin.qq.com/s/iMRXylkU8yk4jdk2h20zmA)</sup> - 一个强大的、专为开发者打造的跨平台端口管理工具。
 - [navop](https://github.com/feigeCode/navop)<sup>[<img height="18px" height="18px" src="https://res.wx.qq.com/a/wx_fed/assets/res/NTI4MWU5.ico" />](https://mp.weixin.qq.com/s/pl3Ghqx209DapygLs5YluQ)</sup> - 数据库、`SSH`、`SFTP`、终端、远程桌面、监控与 `AI` 一体化的原生桌面工作台。
 - [Lithe-IDEA](https://github.com/1lck/Lithe-IDEA) - 一款基于 `Viva`（Go 原生工作台）+ `Rust Core` 重构的插件化、可插拔跨平台原生 `IDE`.
+- [ScrollCadence](https://github.com/coderpan/ScrollCadence) - 纯 Swift 6（MIT）macOS AppKit 滚动事件节拍与回调延迟诊断包，用于定位 60 Hz / 120 Hz 触控板滚动卡顿。
 
 **[⬆️ 回到顶部 ](#github-gitee-优秀的开源项目)**
 
